@@ -88,9 +88,17 @@
     <div class="bg-grid"></div>
 
     <header class="site-header container">
+    <!-- 左侧：返回主站按钮 + 品牌名 -->
+    <div style="display: flex; align-items: center; gap: 20px;">
+        <a href="https://woods-corp.jp/" style="color: var(--primary); text-decoration: none; font-size: 13px; border: 1px solid rgba(0, 229, 255, 0.3); padding: 6px 14px; border-radius: 20px; transition: all 0.3s ease; display: flex; align-items: center; gap: 5px;" onmouseover="this.style.background='var(--primary)'; this.style.color='#000';" onmouseout="this.style.background='transparent'; this.style.color='var(--primary)';">
+            <i class="fas fa-arrow-left"></i> WOODS公式サイト
+        </a>
         <div class="logo-text">ARCTERYX AI</div>
-        <div class="partner-badge">日本公式パートナー</div>
-    </header>
+    </div>
+    
+    <!-- 右侧：日本公式パートナー徽章 -->
+    <div class="partner-badge">日本公式パートナー</div>
+</header>
 
     <section class="hero container">
         <!-- 视频背景，muted 保证无音乐且允许自动播放 -->
