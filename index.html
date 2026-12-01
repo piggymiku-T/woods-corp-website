@@ -357,7 +357,7 @@ p{margin:0;}
 }
 .consent a{color:var(--gold);text-decoration:underline;text-underline-offset:3px;}
 .form-status{margin-top:14px;font-size:13px;line-height:1.7;}
-.form-status.is-ok{color:#8FD19E;}
+.form-status.is-ok{display:block;margin-top:16px;padding:16px 18px;border:1px solid rgba(143,209,158,.45);background:rgba(143,209,158,.08);border-radius:2px;color:#8FD19E;font-size:13.5px;line-height:1.8;}
 .form-status.is-err{color:#E28C8C;}
 
 /* ---------- page hero (sub pages) ---------- */
@@ -1384,21 +1384,16 @@ p, .sec-lead, .card p, .tier p, .faq .answer {
       status.textContent = '';
 
       var fd = new FormData(form);
-      fetch('https://woods-chat.lin-285.workers.dev/api/contact', {
+            fd.append('access_key', '9983b9f6-b32f-4f9c-8b7d-ba8e28cb3410');
+      fd.append('subject', '【官网咨询】' + location.pathname);
+      fd.append('from_name', 'WOODS Corporation Website');
+      fetch('https://api.web3forms.com/submit', {
         method: 'POST',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({
-          name: fd.get('name') || '',
-          email: fd.get('email') || '',
-          company: fd.get('company') || '',
-          message: fd.get('message') || '',
-          botcheck: fd.get('botcheck') || '',
-          page: location.pathname
-        })
+        body: fd
       })
         .then(function (res) { return res.json(); })
         .then(function (result) {
-          if (!result.ok) throw new Error(result.message || 'failed');
+          if (!result.success) throw new Error(result.message || 'failed');
           status.className = 'form-status is-ok';
           status.textContent = doc.documentElement.lang.indexOf('zh') === 0
             ? '✓ 已收到您的咨询，我们将在 1–2 个工作日内回复。'
