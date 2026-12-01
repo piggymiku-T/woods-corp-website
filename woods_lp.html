@@ -485,6 +485,29 @@
     </style>
 </head>
 <body>
+<div class="lp-topbar">
+  <a class="lp-brand" href="/">WOODS <span>CORPORATION</span></a>
+  <nav class="lp-nav">
+    <a href="/services/china-entry-advisory/">進出支援顧問</a>
+    <a href="/insights/">コラム</a>
+    <a href="/case-studies/">実績・事例</a>
+    <a class="lp-cta" href="/#contact">無料相談</a>
+  </nav>
+</div>
+<style>
+.lp-topbar{position:sticky;top:0;z-index:999;display:flex;align-items:center;justify-content:space-between;
+  gap:24px;padding:14px 28px;background:rgba(15,14,12,.94);backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(255,255,255,.08);}
+.lp-brand{font-size:12px;letter-spacing:.26em;color:#EDEAE4;text-decoration:none;font-weight:600;}
+.lp-brand span{color:#C9A96E;}
+.lp-nav{display:flex;align-items:center;gap:22px;}
+.lp-nav a{font-size:12.5px;color:#A7A199;text-decoration:none;transition:color .2s;}
+.lp-nav a:hover{color:#C9A96E;}
+.lp-nav .lp-cta{color:#141210;background:#C9A96E;padding:9px 18px;border-radius:2px;font-weight:600;}
+.lp-nav .lp-cta:hover{background:#E4CB95;color:#141210;}
+@media (max-width:760px){.lp-topbar{padding:12px 16px;}.lp-nav{gap:14px;}.lp-nav a:not(.lp-cta){display:none;}}
+</style>
+
 
     <a class="skip-link" href="#main">本文へスキップ</a>
 
@@ -814,6 +837,12 @@
     </div>
 
     <footer>&copy; 2026 WOODS CORPORATION | AI-DRIVEN WEB SOLUTIONS</footer>
+<section class="lp-cross" style="background:#141312;border-top:1px solid rgba(255,255,255,.08);padding:56px 24px;text-align:center;">
+  <p style="font-family:'Noto Serif JP',serif;font-size:clamp(18px,2.4vw,26px);color:#F4F0E9;margin:0 0 14px;line-height:1.7;">中国進出の「行く・止める・どう行く」で、迷っていませんか。</p>
+  <p style="font-size:14px;color:#A7A199;margin:0 0 26px;line-height:1.9;">制作と同じ会社が、契約の語用判断から現地パートナーの見極めまで、月額15万円から伴走します。</p>
+  <a href="/services/china-entry-advisory/" style="display:inline-block;font-size:14px;color:#C9A96E;border:1px solid rgba(201,169,110,.45);padding:14px 28px;border-radius:2px;text-decoration:none;">進出支援顧問を見る →</a>
+</section>
+
 
     <!-- GA4 を使う場合は測定IDを入れてコメントを解除してください
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
