@@ -578,6 +578,19 @@ p, .sec-lead, .card p, .tier p, .faq .answer {
 .nlos-link:hover{color:#C9A96E;border-color:rgba(201,169,110,.30);background:rgba(201,169,110,.10);}
 .nlos-link svg{width:10px;height:10px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;}
 @media (max-width:1180px){.nlos-link{display:none;}}
+
+/* --- 狭い画面: ヘッダー右側が画面外に出るのを防ぐ（2026-12-15） --- */
+@media (max-width:720px){
+  .header-actions{gap:8px;}
+  .header-actions .lang{padding:5px 9px;}
+  .header-actions .lang[lang="en"]{display:none;}
+  .header-actions .btn--sm{padding:8px 11px;font-size:11px;}
+}
+
+/* --- ドロワーの高さ：.header の backdrop-filter が fixed の基準になるため 100dvh を明示（2026-12-15） --- */
+@media (max-width:1180px){.nav{height:100vh;height:100dvh;}}
+
+@media (max-width:480px){.header-actions .lang{display:none;}}
 </style>
 </head>
 <body>

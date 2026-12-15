@@ -565,6 +565,19 @@ p, .sec-lead, .card p, .tier p, .faq .answer {
 .nlos-link:hover{color:#C9A96E;border-color:rgba(201,169,110,.30);background:rgba(201,169,110,.10);}
 .nlos-link svg{width:10px;height:10px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;}
 @media (max-width:1180px){.nlos-link{display:none;}}
+
+/* --- 狭い画面: ヘッダー右側が画面外に出るのを防ぐ（2026-12-15） --- */
+@media (max-width:720px){
+  .header-actions{gap:8px;}
+  .header-actions .lang{padding:5px 9px;}
+  .header-actions .lang[lang="en"]{display:none;}
+  .header-actions .btn--sm{padding:8px 11px;font-size:11px;}
+}
+
+/* --- ドロワーの高さ：.header の backdrop-filter が fixed の基準になるため 100dvh を明示（2026-12-15） --- */
+@media (max-width:1180px){.nav{height:100vh;height:100dvh;}}
+
+@media (max-width:480px){.header-actions .lang{display:none;}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "name": "在中国采购，和在中国的工厂下订单，是两件事。", "description": "找工厂之前，要先决定：做什么、什么标准、验到什么程度。这三件事没定，报价就无法比较。", "serviceType": "在中国采购，和在中国的工厂下订单，是两件事。", "provider": {"@type": "Organization", "name": "WOODS Corporation", "url": "https://woods-corp.jp/"}, "areaServed": [{"@type": "Country", "name": "Japan"}, {"@type": "Country", "name": "China"}], "url": "https://woods-corp.jp/zh/oem/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://woods-corp.jp/zh/"}, {"@type": "ListItem", "position": 2, "name": "在中国采购，和在中国的工厂下订单，是两件事。", "item": "https://woods-corp.jp/zh/oem/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "已有合作工厂，只做评估可以吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。看现有的报价、验品标准、合同条件，整理改善点。"}}, {"@type": "Question", "name": "少量生产也能谈吗？", "acceptedAnswer": {"@type": "Answer", "text": "取决于数量。请先告知规格与数量。"}}, {"@type": "Question", "name": "验品时能到现场吗？", "acceptedAnswer": {"@type": "Answer", "text": "必要时与合作方联动安排到场。"}}, {"@type": "Question", "name": "品质能保证吗？", "acceptedAnswer": {"@type": "Answer", "text": "我们设计标准和确认机制，但不做品质保证。"}}, {"@type": "Question", "name": "只检查合同可以吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。一份 3 万日元起。"}}, {"@type": "Question", "name": "通关和运输呢？", "acceptedAnswer": {"@type": "Answer", "text": "与合作方联动安排。实际操作按案件确认。"}}]}]}</script>
 </head>

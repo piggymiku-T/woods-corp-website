@@ -565,6 +565,19 @@ p, .sec-lead, .card p, .tier p, .faq .answer {
 .nlos-link:hover{color:#C9A96E;border-color:rgba(201,169,110,.30);background:rgba(201,169,110,.10);}
 .nlos-link svg{width:10px;height:10px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;}
 @media (max-width:1180px){.nlos-link{display:none;}}
+
+/* --- 狭い画面: ヘッダー右側が画面外に出るのを防ぐ（2026-12-15） --- */
+@media (max-width:720px){
+  .header-actions{gap:8px;}
+  .header-actions .lang{padding:5px 9px;}
+  .header-actions .lang[lang="en"]{display:none;}
+  .header-actions .btn--sm{padding:8px 11px;font-size:11px;}
+}
+
+/* --- ドロワーの高さ：.header の backdrop-filter が fixed の基準になるため 100dvh を明示（2026-12-15） --- */
+@media (max-width:1180px){.nav{height:100vh;height:100dvh;}}
+
+@media (max-width:480px){.header-actions .lang{display:none;}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "name": "活动不是策划，是运营定输赢。", "description": "招募、审查、当天运营、赞助、宣传，全部自己做。公开招募型国际活动已办 5 届。", "serviceType": "活动不是策划，是运营定输赢。", "provider": {"@type": "Organization", "name": "WOODS Corporation", "url": "https://woods-corp.jp/"}, "areaServed": [{"@type": "Country", "name": "Japan"}, {"@type": "Country", "name": "China"}], "url": "https://woods-corp.jp/zh/event/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://woods-corp.jp/zh/"}, {"@type": "ListItem", "position": 2, "name": "活动不是策划，是运营定输赢。", "item": "https://woods-corp.jp/zh/event/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "有哪些实绩？", "acceptedAnswer": {"@type": "Answer", "text": "公开招募型国际活动已办 5 届，第一届从会场开始。"}}, {"@type": "Question", "name": "只做当天运营可以吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，但从招募审查开始设计，结果更稳。"}}, {"@type": "Question", "name": "能接待海外报名吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，接待窗口与材料・面谈的安排一起设计。"}}, {"@type": "Question", "name": "到场人数能保证吗？", "acceptedAnswer": {"@type": "Answer", "text": "不能保证。我们做招募设计与执行。"}}, {"@type": "Question", "name": "能介绍赞助方吗？", "acceptedAnswer": {"@type": "Answer", "text": "在合作方范围内商谈。"}}, {"@type": "Question", "name": "会场也能找吗？", "acceptedAnswer": {"@type": "Answer", "text": "整理条件后与合作方联动。"}}]}]}</script>
 </head>
