@@ -6,6 +6,9 @@
 
 ## 主要ページ
 
+- [進出判断チェック（無料）](https://woods-corp.jp/check/): 3つの質問に答えると、その場で判定が出る無料チェック。送信不要。中国進出の「行く・止める・どう行く」を先に切り分ける入口。
+- [サービス一覧](https://woods-corp.jp/services/): 全9サービス（進出支援顧問・法人設立・OEM調達・越境EC構築・Web/LP制作・イベント運営・オフショア開発・IPライセンス・無料判断チェック）。
+- [English](https://woods-corp.jp/en/): Cross-border advisory between Japan and China (English).
 - [中文版・日本進出](https://woods-corp.jp/zh/): 中国企業の日本市場参入支援（面向中国企业）。
 - [トップ](https://woods-corp.jp/): 中国進出支援・日中クロスボーダー顧問。月額15万円から。
 - [進出支援顧問](https://woods-corp.jp/services/china-entry-advisory/): 月1回の判断会議。契約書2本、パートナー調査1社込み。見極め15万／標準25万／伴走40万円〜。
@@ -13,6 +16,19 @@
 - [実績・事例](https://woods-corp.jp/case-studies/): OEM契約の語用修正、パートナー見極め、越境EC商標防衛、中国IPO支援5社。
 - [NLOS技術](https://woods-corp.jp/nlos-tech/): 非視域イメージングによる地中配管の腐食・漏洩リスク診断（別事業）。
 - [プライバシーポリシー](https://woods-corp.jp/privacy/): 個人情報の取扱い。
+
+## サービス個別ページ（9）
+
+- [進出判断チェック（無料）](https://woods-corp.jp/check/): 3つの質問で即時判定。送信不要。
+- [進出支援顧問](https://woods-corp.jp/services/china-entry-advisory/): 月1回の判断会議。月額15万円から。
+- [法人設立](https://woods-corp.jp/services/company-setup/): 会社形態、登記、銀行口座、事務所、ビザ。
+- [OEM調達](https://woods-corp.jp/services/oem-sourcing/): 工場選定、検品基準、見積と契約条件。
+- [越境EC構築](https://woods-corp.jp/services/ec-build/): 平台選定、商品ページ、運営フロー。
+- [Web/LP制作](https://woods-corp.jp/services/web-lp/): 問い合わせを増やす1ページ完結のLP。49,800円〜。
+- [イベント運営](https://woods-corp.jp/services/event-production/): 国際公募型イベントの企画・運営を内製で5回実施。
+- [オフショア開発](https://woods-corp.jp/services/offshore-dev/): 日本側窓口と中国側チームの両方を持つ開発体制。
+- [IPライセンス](https://woods-corp.jp/services/ip-license/): 版権元との契約から商品化まで、日中双方向。
+- [コラム](https://woods-corp.jp/insights/): 契約書・価格・販路・撤退の判断を書いた記事一覧。
 
 ## 会社情報
 
