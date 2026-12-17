@@ -30,6 +30,10 @@
 - [IPライセンス](https://woods-corp.jp/services/ip-license/): 版権元との契約から商品化まで、日中双方向。
 - [コラム](https://woods-corp.jp/insights/): 契約書・価格・販路・撤退の判断を書いた記事一覧。
 
+## ARCTERYX AI（AIGC クリエイティブエンジン・日本公式パートナー）
+
+- [ARCTERYX AI](https://woods-corp.jp/arcteryx-ai/): テキストから2Dアニメーション、3D実写ドラマ、インタラクティブゲームまでを生成するAIGCプラットフォーム。WOODSは奇想無限（CycloneStrike）の日本公式パートナー。利用は https://www.imagflux.com/index?c=jp001 から。
+
 ## 会社情報
 
 - 社名: 株式会社ウッズ・コーポレーション（WOODS Corporation CO.,LTD.）
